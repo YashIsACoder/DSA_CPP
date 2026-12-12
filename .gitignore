@@ -1,0 +1,13 @@
+# private, kept locally
+Notes/
+CHECKLIST.md
+CTCI/
+ADM/reading_notes.md
+
+# build output
+Code/build/
+ADM/insertion
+ADM/ptr
+ADM/reservoir
+
+.DS_Store
